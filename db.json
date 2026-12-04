@@ -1,0 +1,163 @@
+{
+  "users": [
+    {
+      "email": "anapaula@gmail.com",
+      "password": "$2a$10$HacRbnvR8D79HBLhesREW.FaEa1G1oVVV3Dj1AWME.1uASZg3iJcq",
+      "nome": "Ana Paula ",
+      "sobrenome": "Silva",
+      "tipo": "responsavel",
+      "id": 2
+    },
+    {
+      "email": "josesilva@gmail.com",
+      "password": "$2a$10$OC65oipKXDOQR9oRvRwE6udWXXLNx3UNTA9xKtXhSCLGz7EhW0bsi",
+      "nome": "José",
+      "sobrenome": "Silva",
+      "tipo": "responsavel",
+      "id": 3
+    },
+    {
+      "email": "a@gmail.com",
+      "password": "$2a$10$qUPF4LT9FrKcAkcxu8Y79eUJqvOPmBgMAvSq.Lj6PTk./lWiwU1Ua",
+      "nome": "Wellington ",
+      "sobrenome": "gregorio ",
+      "tipo": "professor",
+      "id": 4
+    },
+    {
+      "email": "professor@teste.com",
+      "password": "$2a$10$cAo2rONwFtvQ5WtPSeOSQOEMArPVd9Ep5hKHL0pQAJYjwoKMkG8BS",
+      "nome": "João ",
+      "sobrenome": "Silva",
+      "tipo": "professor",
+      "id": 5
+    },
+    {
+      "email": "anamaria@gmail.com",
+      "password": "$2a$10$6id67HmOXX4pYvaXh4l8/.O2kFYPDxtmSasNWCzukVayQQZgJxJSq",
+      "nome": "Ana Maria",
+      "sobrenome": "Silva",
+      "tipo": "responsavel",
+      "id": 6
+    },
+    {
+      "email": "mariasilva@gestor.com",
+      "password": "$2a$10$qHStaMlslbyLe19sfhxX5upAFFvsphpjkq.z8yP4lJneoQl9a67w6",
+      "nome": "Maria",
+      "sobrenome": "Silva ",
+      "tipo": "gestor",
+      "id": 7
+    }
+  ],
+  "alunos": [
+    {
+      "id": 1,
+      "nome": "Ana Silva",
+      "matricula": "2024001",
+      "turmaId": 1,
+      "responsavelId": 1,
+      "userId": 5
+    },
+    {
+      "id": 2,
+      "nome": "Bruno Costa",
+      "matricula": "2024002",
+      "turmaId": 1,
+      "responsavelId": 2,
+      "userId": 5
+    }
+  ],
+  "turmas": [
+    {
+      "id": 1,
+      "nome": "3º Ano A",
+      "ano": 2024,
+      "turno": "Manhã",
+      "professorId": 1,
+      "userId": 5
+    },
+    {
+      "id": 2,
+      "nome": "3º Ano B",
+      "ano": 2024,
+      "turno": "Tarde",
+      "professorId": 2,
+      "userId": 5
+    }
+  ],
+  "comunicados": [
+    {
+      "titulo": "A",
+      "mensagem": "B",
+      "destinatarioIds": ["1"],
+      "autorId": 4,
+      "autorNome": "Wellington  gregorio ",
+      "criadoEm": "2026-10-31T21:20:11.553Z",
+      "id": 1
+    },
+    {
+      "titulo": "Comunicado de teste",
+      "mensagem": "Olá! Este é um comunicado de exemplo para você testar a visualização de mensagens no aplicativo Prisma.",
+      "destinatarioIds": ["4"],
+      "autorId": 1,
+      "autorNome": "Professor Demo",
+      "criadoEm": "2026-10-31T21:22:22.663Z",
+      "id": 2
+    },
+    {
+      "titulo": "teste",
+      "mensagem": "teste",
+      "destinatarioIds": ["4"],
+      "alunoId": "1",
+      "alunoNome": "Ana Silva",
+      "autorId": 7,
+      "autorNome": "Maria Silva ",
+      "criadoEm": "2026-11-23T00:13:12.875Z",
+      "id": 3
+    },
+    {
+      "titulo": "testtt",
+      "mensagem": "testet",
+      "destinatarioIds": ["2"],
+      "alunoId": "2",
+      "alunoNome": "Bruno Costa",
+      "autorId": 5,
+      "autorNome": "João  Silva",
+      "criadoEm": "2026-11-23T00:17:20.996Z",
+      "id": 4
+    }
+  ],
+  "ocorrencias": [
+    {
+      "data": "2026-10-30",
+      "turno": "Manhã",
+      "turmaId": 1,
+      "alunoId": 1,
+      "tipo": "Pedagógica",
+      "titulo": "Aaa",
+      "descricao": "Bbbb",
+      "urgente": true,
+      "userId": 4,
+      "criadoEm": "2026-10-31T21:09:07.939Z",
+      "id": 1
+    }
+  ],
+  "professores": [
+    {
+      "id": 1,
+      "nome": "Carlos Mendes",
+      "disciplina": "Matemática",
+      "email": "carlos@escola.com",
+      "turmaIds": [1],
+      "userId": 5
+    },
+    {
+      "id": 2,
+      "nome": "Fernanda Lima",
+      "disciplina": "Português",
+      "email": "fernanda@escola.com",
+      "turmaIds": [2],
+      "userId": 1
+    }
+  ]
+}
